@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ale Crochê | Artesanal & Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#FDFBF7',        /* Linho Lavado */
+              'dusty-rose': '#E6D2CA', /* Argila Nude */
+              'warm-taupe': '#9C8E80', /* Corda/Juta */
+              'charcoal': '#262522',   /* Preto Café */
+              'gold-accent': '#C5A065',/* Ouro Envelhecido */
+              'soft-white': '#FFFFFF',
+              'terracotta': '#BC6C58', /* Terracota Artesanal */
+              'petrol': '#2C4F56',     /* Azul Petróleo Profundo */
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Outfit"', 'sans-serif'],
+            },
+            letterSpacing: {
+              widest: '.2em', // Aumentado para títulos pequenos (legendas)
+            },
+            transitionDuration: {
+              '700': '700ms', /* Duração Premium */
+              '2000': '2000ms',
+            },
+            animation: {
+              'fade-in': 'fadeIn 1.2s ease-out forwards',
+              'slide-up': 'slideUp 1s ease-out forwards',
+              'fade-in-up': 'fadeInUp 1s ease-out forwards',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(30px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+      
+      /* Tipografia Global Refinada */
+      body {
+        font-feature-settings: "ss01", "ss02"; /* Ativa recursos estilísticos se disponíveis */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        line-height: 1.7; /* Aumenta altura da linha para leitura confortável */
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        line-height: 1.2;
+        letter-spacing: -0.02em; /* Leve aproximação para títulos grandes (mais elegante) */
+      }
+      
+      /* Hide scrollbar for clean look in some elements */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* Utilitários de Animação */
+      .paused {
+        animation-play-state: paused;
+      }
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, ::before, ::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-cream text-charcoal antialiased selection:bg-dusty-rose selection:text-charcoal">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
